@@ -193,3 +193,10 @@ date,mode,event,symbol,details
 2026-11-24,paper,SELL,META,591.72 x2 pnl=-161
 2026-11-24,paper,EXIT_SIGNAL,LLY,יציאה בזמן: 15 ימי מסחר בלי התקדמות של 1R (-2.0%)
 2026-11-25,paper,SELL,LLY,1370.23 x2 pnl=373
+2026-12-03,paper,BLOCKED,CRWD,breakout quality ['תשואה להון']
+2026-12-03,paper,BLOCKED,PANW,breakout quality ['תשואה להון']
+2026-12-03,paper,ENTRY_SIGNAL,OKTA,breakout close=232.17 rs=40.6 planned
+2026-12-03,paper,ENTRY_SIGNAL,IBM,breakout close=274.67 rs=22.2 planned
+2026-12-03,paper,ENTRY_SIGNAL,FTNT,breakout close=164.58 rs=9.7 planned
+2026-12-03,paper,ENTRY_SIGNAL,FFIV,breakout close=391.90 rs=4.3 כבר יש 3 פוזיציות בסקטור Technology
+2026-12-03,paper,ENTRY_SIGNAL,ELV,pullback close=387.47 rs=-1.8 planned

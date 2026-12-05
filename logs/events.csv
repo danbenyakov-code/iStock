@@ -205,3 +205,9 @@ date,mode,event,symbol,details
 2026-12-04,paper,BLOCKED,PANW,breakout quality ['תשואה להון']
 2026-12-04,paper,ENTRY_SIGNAL,WMB,breakout close=73.83 rs=4.8 planned
 2026-12-04,paper,ENTRY_SIGNAL,FFIV,breakout close=391.90 rs=4.3 planned
+2026-12-05,paper,BUY,OKTA,231.25 x4 stop=198.90
+2026-12-05,paper,BUY,IBM,276.42 x8 stop=258.22
+2026-12-05,paper,SKIP,FTNT,"נפתח ב-$171.17, מעל מחיר המקסימום $168.70. לא רודפים"
+2026-12-05,paper,BUY,ELV,391.38 x4 stop=359.14
+2026-12-05,paper,BUY,WMB,72.09 x43 stop=69.32
+2026-12-05,paper,BUY,FFIV,389.97 x4 stop=356.49

@@ -1,5 +1,5 @@
 {
-"date": "2026-12-03",
+"date": "2026-12-10",
 "TA": [
 "AFCON.TA",
 "ALHE.TA",
@@ -82,7 +82,6 @@
 "ADSK",
 "AEE",
 "AEP",
-"AES",
 "AFL",
 "AIG",
 "AIZ",
@@ -460,6 +459,7 @@
 "REGN",
 "RF",
 "RJF",
+"RKT",
 "RL",
 "RMD",
 "ROK",
@@ -477,6 +477,7 @@
 "SKYD",
 "SLB",
 "SMCI",
+"SN",
 "SNA",
 "SNDK",
 "SNPS",
@@ -499,7 +500,6 @@
 "T",
 "TDG",
 "TDY",
-"TECH",
 "TEL",
 "TER",
 "TFC",

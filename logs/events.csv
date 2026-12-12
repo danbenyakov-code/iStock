@@ -212,3 +212,5 @@ date,mode,event,symbol,details
 2026-12-05,paper,BUY,WMB,72.09 x43 stop=69.32
 2026-12-05,paper,BUY,FFIV,389.97 x4 stop=356.49
 2026-12-11,paper,EXIT_SIGNAL,OKTA,סטופ התחלתי (קטיעת הפסד): סגירה $196.28 מתחת ל-$198.90
+2026-12-12,paper,SELL,OKTA,193.93 x4 pnl=-459
+2026-12-12,paper,EXIT_SIGNAL,WMB,סטופ התחלתי (קטיעת הפסד): סגירה $68.64 מתחת ל-$69.32

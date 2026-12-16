@@ -216,3 +216,5 @@ date,mode,event,symbol,details
 2026-12-12,paper,EXIT_SIGNAL,WMB,סטופ התחלתי (קטיעת הפסד): סגירה $68.64 מתחת ל-$69.32
 2026-12-15,paper,SELL,WMB,69.14 x43 pnl=-65
 2026-12-15,paper,EXIT_SIGNAL,EXPD,יציאה בזמן: 24 ימי מסחר בלי התקדמות של 1R (+4.1%)
+2026-12-16,paper,SELL,EXPD,194.23 x15 pnl=876
+2026-12-16,paper,EXIT_SIGNAL,ELV,סטופ התחלתי (קטיעת הפסד): סגירה $353.55 מתחת ל-$359.14

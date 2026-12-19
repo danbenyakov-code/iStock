@@ -218,3 +218,5 @@ date,mode,event,symbol,details
 2026-12-15,paper,EXIT_SIGNAL,EXPD,יציאה בזמן: 24 ימי מסחר בלי התקדמות של 1R (+4.1%)
 2026-12-16,paper,SELL,EXPD,194.23 x15 pnl=876
 2026-12-16,paper,EXIT_SIGNAL,ELV,סטופ התחלתי (קטיעת הפסד): סגירה $353.55 מתחת ל-$359.14
+2026-12-19,paper,SELL,ELV,356.72 x4 pnl=-381
+2026-12-19,paper,ENTRY_SIGNAL,ISRA.TA,pullback close=213.10 rs=-0.5 planned

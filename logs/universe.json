@@ -1,5 +1,5 @@
 {
-"date": "2026-12-17",
+"date": "2026-12-24",
 "TA": [
 "AFCON.TA",
 "ALHE.TA",
@@ -108,7 +108,6 @@
 "APO",
 "APP",
 "APTV",
-"ARE",
 "ARES",
 "ATO",
 "AVGO",
@@ -350,6 +349,7 @@
 "LITE",
 "LLY",
 "LMT",
+"LNG",
 "LNT",
 "LOW",
 "LRCX",
@@ -378,7 +378,6 @@
 "MMM",
 "MNST",
 "MO",
-"MOS",
 "MPC",
 "MPWR",
 "MRK",
@@ -462,6 +461,7 @@
 "RKT",
 "RL",
 "RMD",
+"ROIV",
 "ROK",
 "ROL",
 "ROP",

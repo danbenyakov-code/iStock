@@ -221,3 +221,4 @@ date,mode,event,symbol,details
 2026-12-19,paper,SELL,ELV,356.72 x4 pnl=-381
 2026-12-19,paper,ENTRY_SIGNAL,ISRA.TA,pullback close=213.10 rs=-0.5 planned
 2026-12-22,paper,BUY,ISRA.TA,213.10 x3133 stop=196.78
+2026-12-25,paper,ENTRY_SIGNAL,KEN.TA,breakout close=23250.00 rs=19.0 planned

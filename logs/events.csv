@@ -222,3 +222,16 @@ date,mode,event,symbol,details
 2026-12-19,paper,ENTRY_SIGNAL,ISRA.TA,pullback close=213.10 rs=-0.5 planned
 2026-12-22,paper,BUY,ISRA.TA,213.10 x3133 stop=196.78
 2026-12-25,paper,ENTRY_SIGNAL,KEN.TA,breakout close=23250.00 rs=19.0 planned
+2026-12-26,paper,BUY,KEN.TA,23250.00 x34 stop=21756.83
+2026-12-26,paper,BLOCKED,HAS,pullback quality ['חוב']
+2026-12-26,paper,BLOCKED,KMB,pullback quality ['חוב']
+2026-12-26,paper,BLOCKED,PFE,pullback quality ['תשואה להון']
+2026-12-26,paper,ENTRY_SIGNAL,ROP,pullback close=452.13 rs=30.4 planned
+2026-12-26,paper,ENTRY_SIGNAL,MAR,pullback close=403.45 rs=18.8 planned
+2026-12-26,paper,ENTRY_SIGNAL,ERIE,pullback close=254.04 rs=18.8 planned
+2026-12-26,paper,ENTRY_SIGNAL,HLT,pullback close=357.28 rs=17.9 אין מספיק מזומן
+2026-12-26,paper,ENTRY_SIGNAL,BF-B,pullback close=27.75 rs=10.9 אין מספיק מזומן
+2026-12-26,paper,ENTRY_SIGNAL,NWMD.TA,breakout close=1778.00 rs=8.5 אין מספיק מזומן
+2026-12-26,paper,ENTRY_SIGNAL,AVY,pullback close=176.04 rs=7.9 אין מספיק מזומן
+2026-12-26,paper,ENTRY_SIGNAL,PKG,pullback close=232.89 rs=2.2 אין מספיק מזומן
+2026-12-26,paper,ENTRY_SIGNAL,WDAY,pullback close=167.04 rs=-7.8 אין מספיק מזומן

@@ -235,3 +235,12 @@ date,mode,event,symbol,details
 2026-12-26,paper,ENTRY_SIGNAL,AVY,pullback close=176.04 rs=7.9 אין מספיק מזומן
 2026-12-26,paper,ENTRY_SIGNAL,PKG,pullback close=232.89 rs=2.2 אין מספיק מזומן
 2026-12-26,paper,ENTRY_SIGNAL,WDAY,pullback close=167.04 rs=-7.8 אין מספיק מזומן
+2026-12-26,paper,BLOCKED,HAS,pullback quality ['חוב']
+2026-12-26,paper,BLOCKED,KMB,pullback quality ['חוב']
+2026-12-26,paper,BLOCKED,PFE,pullback quality ['תשואה להון']
+2026-12-26,paper,ENTRY_SIGNAL,HLT,pullback close=357.28 rs=17.9 planned
+2026-12-26,paper,ENTRY_SIGNAL,BF-B,pullback close=27.75 rs=10.9 planned
+2026-12-26,paper,ENTRY_SIGNAL,AVY,pullback close=176.04 rs=7.9 planned
+2026-12-26,paper,ENTRY_SIGNAL,PTNR.TA,breakout close=3799.00 rs=2.6 אין מספיק מזומן
+2026-12-26,paper,ENTRY_SIGNAL,PKG,pullback close=232.89 rs=2.2 אין מספיק מזומן
+2026-12-26,paper,ENTRY_SIGNAL,WDAY,pullback close=167.04 rs=-7.8 אין מספיק מזומן

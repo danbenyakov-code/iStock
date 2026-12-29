@@ -244,3 +244,10 @@ date,mode,event,symbol,details
 2026-12-26,paper,ENTRY_SIGNAL,PTNR.TA,breakout close=3799.00 rs=2.6 אין מספיק מזומן
 2026-12-26,paper,ENTRY_SIGNAL,PKG,pullback close=232.89 rs=2.2 אין מספיק מזומן
 2026-12-26,paper,ENTRY_SIGNAL,WDAY,pullback close=167.04 rs=-7.8 אין מספיק מזומן
+2026-12-29,paper,BUY,ROP,452.35 x6 stop=429.94
+2026-12-29,paper,BUY,MAR,402.04 x7 stop=387.08
+2026-12-29,paper,BUY,ERIE,256.07 x5 stop=239.30
+2026-12-29,paper,SKIP,HLT,אין מספיק מזומן
+2026-12-29,paper,SKIP,BF-B,אין מספיק מזומן
+2026-12-29,paper,SKIP,AVY,אין מספיק מזומן
+2026-12-29,paper,EXIT_SIGNAL,IBM,יציאה בזמן: 15 ימי מסחר בלי התקדמות של 1R (+1.9%)

@@ -251,3 +251,5 @@ date,mode,event,symbol,details
 2026-12-29,paper,SKIP,BF-B,אין מספיק מזומן
 2026-12-29,paper,SKIP,AVY,אין מספיק מזומן
 2026-12-29,paper,EXIT_SIGNAL,IBM,יציאה בזמן: 15 ימי מסחר בלי התקדמות של 1R (+1.9%)
+2026-12-31,paper,SELL,IBM,282.31 x8 pnl=308
+2026-12-31,paper,ENTRY_SIGNAL,POLI.TA,breakout close=7719.00 rs=-0.8 planned
